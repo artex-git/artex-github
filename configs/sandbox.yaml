@@ -1,0 +1,4 @@
+execution_mode: containerized_sandbox
+require_approval_records: true
+model_provider: agnostic_openai_compatible
+mcp_enabled: true
